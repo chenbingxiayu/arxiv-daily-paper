@@ -32,10 +32,12 @@
 
 ```bash
 # 直接克隆到 Claude Code skills 目录
-git clone https://github.com/chenbingxiayu/arxiv-daily-paper.git ~/.claude/skills/arxiv-daily-paper
+git clone https://github.com/chenbingxiayu/arxiv-daily-paper.git user_path
+cp -r user_path/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
 
 # 或使用 gh CLI
-gh repo clone chenbingxiayu/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
+gh repo clone chenbingxiayu/arxiv-daily-paper user_path
+cp -r user_path/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
 ```
 
 ### 验证安装
@@ -244,14 +246,15 @@ arxiv-daily-paper/
 ### 方法 1: 直接克隆（推荐）
 
 ```bash
-git clone https://github.com/chenbingxiayu/arxiv-daily-paper.git ~/.claude/skills/arxiv-daily-paper
+git clone https://github.com/chenbingxiayu/arxiv-daily-paper.git user_path
+cp -r user_path/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
 ```
 
 ### 方法 2: 从本地目录复制
 
 ```bash
 # 如果你有本地 skill
-cp -r /path/to/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
+cp -r /path/to/arxiv-daily-paper/arxiv-daily-paper ~/.claude/skills/arxiv-daily-paper
 ```
 
 ## 论文阅读方法论
